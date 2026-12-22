@@ -1,54 +1,58 @@
-# PDFFields
+# PDFFields Open-Source MIT CLI Suite
 
-Browser-local PDF engineering, redaction auditing, fillable forms, and QuickBooks `.QBO` accounting utilities. Every tool runs inside local browser RAM with zero file uploads to third-party servers.
+Zero-dependency, local-first Node.js CLIs for auditing PDF security, redaction leaks, AcroForm fields, accessibility, print geometry, and bank accounting files (`.QBO`, `.OFX`, `.QFX`, `.QIF`, `.CSV`, `.XLSX`) directly on your own machine with **0 KB uploaded**.
 
-Website: [https://www.pdffields.com](https://www.pdffields.com)
+Prefer a visual browser-local workbench (runs entirely inside browser RAM, 0 KB uploaded)? Visit **[pdffields.com](https://www.pdffields.com/)** (117+ browser-local PDF & financial tools).
 
-## Browser-Local Web Tools
+## Live MIT CLI Tools (33 Repositories)
 
-| Category | Flagship Tools |
-| --- | --- |
-| PDF Forms & Tax Filings | [Fillable PDF Creator](https://www.pdffields.com/fillable-pdf), [Fillable Invoice PDF](https://www.pdffields.com/fillable-invoice-pdf), [Word to Fillable PDF](https://www.pdffields.com/word-to-fillable-pdf), [PDF to Web Form](https://www.pdffields.com/pdf-to-web-form), [Fill & Sign PDF](https://www.pdffields.com/fill-and-sign), [Fill W-9 PDF](https://www.pdffields.com/fill-w9-pdf) |
-| Redaction, Compliance & Legal | [Remove JavaScript from PDF](https://www.pdffields.com/remove-javascript-from-pdf), [PDF Redaction Checker](https://www.pdffields.com/pdf-redaction-checker), [True Raster Redact PDF](https://www.pdffields.com/redact-pdf), [Redact Bank Statement PDF](https://www.pdffields.com/redact-bank-statement-pdf), [Bates Numbering PDF](https://www.pdffields.com/bates-numbering-pdf), [Flatten PDF](https://www.pdffields.com/flatten-pdf), [Remove Comments from PDF](https://www.pdffields.com/remove-comments-from-pdf), [Remove Links from PDF](https://www.pdffields.com/remove-links-from-pdf), [PDF Metadata Editor](https://www.pdffields.com/pdf-metadata-editor) |
-| Accounting & Bank Statements | [PDF to QBO](https://www.pdffields.com/pdf-to-qbo), [CSV to QBO](https://www.pdffields.com/csv-to-qbo), [QIF to QBO](https://www.pdffields.com/qif-to-qbo), [QBO to CSV](https://www.pdffields.com/qbo-to-csv), [OFX to Excel](https://www.pdffields.com/ofx-to-excel), [QBO File Validator](https://www.pdffields.com/qbo-file-validator), [Bank Statement to Excel](https://www.pdffields.com/bank-statement-to-excel), [Extract Tables from PDF](https://www.pdffields.com/extract-tables-from-pdf), [PDF to Excel](https://www.pdffields.com/pdf-to-excel), [PDF to CSV](https://www.pdffields.com/pdf-to-csv) |
-| Developer, Print & Core PDF Utilities | [Split PDF Pages in Half](https://www.pdffields.com/split-pdf-pages-in-half), [PDF to GIF](https://www.pdffields.com/pdf-to-gif), [Add Blank Page to PDF](https://www.pdffields.com/add-blank-page-to-pdf), [Add Margins to PDF](https://www.pdffields.com/add-margins-to-pdf), [PDF DPI Checker](https://www.pdffields.com/pdf-dpi-checker), [PDF to JSON & NDJSON](https://www.pdffields.com/pdf-to-json), [Deskew PDF](https://www.pdffields.com/deskew-pdf), [Compare PDF](https://www.pdffields.com/compare-pdf), [Compress PDF](https://www.pdffields.com/compress-pdf), [Merge PDF](https://www.pdffields.com/merge-pdf), [Split PDF](https://www.pdffields.com/split-pdf), [Unlock PDF](https://www.pdffields.com/unlock-pdf), [Protect PDF](https://www.pdffields.com/protect-pdf) |
-
-## Open-Source MIT Audit CLIs (Zero Dependencies)
-
-Zero-dependency Node.js (`>=18`) inspection and audit CLIs for CI pipelines, legal review, accounting workflows, and local security checks. Run directly with `node <repo>/cli.mjs <file>`.
-
-| Repository | Purpose | Web Companion |
+| CLI Repository | What It Audits Locally | Browser-Local Companion |
 | --- | --- | --- |
-| [`pdf-bank-statement-qbo-audit`](https://github.com/pdffields/pdf-bank-statement-qbo-audit) | Audit PDF bank statements for extractable text, running balances, and QBO import readiness | [PDF to QBO](https://www.pdffields.com/pdf-to-qbo) |
-| [`qbo-ol222-encoding-fixer`](https://github.com/pdffields/qbo-ol222-encoding-fixer) | Detect and repair QuickBooks OL-222 invalid SGML entities, non-ASCII bytes, and broken tags | [Fix QuickBooks OL-222 Error](https://www.pdffields.com/fix-quickbooks-ol-222-error) |
-| [`csv-qbo-preflight`](https://github.com/pdffields/csv-qbo-preflight) | Preflight bank CSV exports for dates, amounts, duplicates, and QuickBooks Web Connect compatibility | [CSV to QBO](https://www.pdffields.com/csv-to-qbo) |
-| [`pdf-invoice-acroform-audit`](https://github.com/pdffields/pdf-invoice-acroform-audit) | Audit fillable invoice PDFs for AcroForm field completeness, calculation actions, and metadata leaks | [Fillable Invoice PDF](https://www.pdffields.com/fillable-invoice-pdf) |
-| [`w9-pdf-audit`](https://github.com/pdffields/w9-pdf-audit) | Preflight IRS Form W-9 PDFs for TIN formatting, tax classification checkboxes, and signature readiness | [Fill W-9 PDF](https://www.pdffields.com/fill-w9-pdf) |
-| [`pdf-table-excel-audit`](https://github.com/pdffields/pdf-table-excel-audit) | Audit tabular PDF statements for column alignment, numeric parsing, and Excel export fidelity | [PDF to Excel](https://www.pdffields.com/pdf-to-excel) |
-| [`pdf-table-grid-audit`](https://github.com/pdffields/pdf-table-grid-audit) | Inspect ruled and borderless PDF table grids, row consistency, and formula-injection safety | [Extract Tables from PDF](https://www.pdffields.com/extract-tables-from-pdf) |
-| [`excel-reconciliation-audit`](https://github.com/pdffields/excel-reconciliation-audit) | Verify opening balances, debits, credits, and closing balance reconciliation across Excel ledgers | [Bank Reconciliation Excel](https://www.pdffields.com/bank-reconciliation-excel) |
-| [`qbo-to-csv-audit`](https://github.com/pdffields/qbo-to-csv-audit) | Parse QuickBooks `.QBO`/`.OFX` ledgers and audit transaction counts, dates, and CSV export integrity | [QBO to CSV](https://www.pdffields.com/qbo-to-csv) |
-| [`pdf-redaction-audit`](https://github.com/pdffields/pdf-redaction-audit) | Detect hidden text underneath black redaction boxes and unflattened annotations | [PDF Redaction Checker](https://www.pdffields.com/pdf-redaction-checker) |
-| [`qbo-ol222-validator`](https://github.com/pdffields/qbo-ol222-validator) | Validate QuickBooks Web Connect `.QBO` files against OL-222 and OFX/SGML rules | [QBO File Validator](https://www.pdffields.com/qbo-file-validator) |
-| [`pdf-acroform-audit`](https://github.com/pdffields/pdf-acroform-audit) | Inspect AcroForm fields, XFA packets, widgets, and read-only states | [Fillable PDF Creator](https://www.pdffields.com/fillable-pdf) |
-| [`pdf-bates-audit`](https://github.com/pdffields/pdf-bates-audit) | Verify Bates number sequence continuity, gaps, and duplicates across productions | [Bates Numbering PDF](https://www.pdffields.com/bates-numbering-pdf) |
-| [`pdf-metadata-audit`](https://github.com/pdffields/pdf-metadata-audit) | Audit `/Info` dictionary tags, XMP XML packets, and incremental `%%EOF` revisions | [PDF Metadata Editor](https://www.pdffields.com/pdf-metadata-editor) |
-| [`pdf-security-audit`](https://github.com/pdffields/pdf-security-audit) | Inspect encryption revision, cipher strength, and all 8 PDF permission flags | [Unlock PDF](https://www.pdffields.com/unlock-pdf) |
-| [`pdf-xref-audit`](https://github.com/pdffields/pdf-xref-audit) | Inspect cross-reference tables, xref streams, object counts, and trailer chains | [Compare PDF](https://www.pdffields.com/compare-pdf) |
-| [`pdf-page-geometry-audit`](https://github.com/pdffields/pdf-page-geometry-audit) | Audit MediaBox, CropBox, BleedBox, TrimBox, and rotation per page | [Crop PDF](https://www.pdffields.com/crop-pdf) |
-| [`pdf-image-audit`](https://github.com/pdffields/pdf-image-audit) | Inventory embedded XObject images, resolutions, filters, and effective DPI | [Compress PDF](https://www.pdffields.com/compress-pdf) |
-| [`pdf-color-audit`](https://github.com/pdffields/pdf-color-audit) | Audit DeviceRGB, DeviceCMYK, DeviceGray, and ICCBased color spaces | [PDF to Grayscale](https://www.pdffields.com/pdf-to-grayscale) |
-| [`csv-formula-audit`](https://github.com/pdffields/csv-formula-audit) | Detect spreadsheet formula injection (`=`, `+`, `-`, `@`) in CSV exports | [PDF to CSV](https://www.pdffields.com/pdf-to-csv) |
-| [`docx-metadata-audit`](https://github.com/pdffields/docx-metadata-audit) | Inspect Office Open XML `core.xml`, `app.xml`, comments, and tracked changes | [Word to PDF](https://www.pdffields.com/word-to-pdf) |
-| [`xlsx-metadata-audit`](https://github.com/pdffields/xlsx-metadata-audit) | Audit Excel `.xlsx` workbook metadata, external links, and hidden sheets | [Excel to PDF](https://www.pdffields.com/excel-to-pdf) |
-| [`html-tracker-audit`](https://github.com/pdffields/html-tracker-audit) | Scan HTML documents for third-party scripts, tracking pixels, and beacons | [HTML to PDF](https://www.pdffields.com/html-to-pdf) |
+| [`csv-formula-audit`](https://github.com/pdffields/csv-formula-audit) | Zero-dependency CLI & Node.js library auditing CSV/TSV OWASP CWE-1236 formula injection & accounting hygiene. | [`pdffields.com/pdf-to-csv`](https://www.pdffields.com/pdf-to-csv) |
+| [`csv-qbo-preflight`](https://github.com/pdffields/csv-qbo-preflight) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`docx-form-fields-audit`](https://github.com/pdffields/docx-form-fields-audit) | Zero-dependency Node.js CLI to audit Word (.docx) files for legacy form fields, content controls, and fillable PDF readiness locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`docx-metadata-audit`](https://github.com/pdffields/docx-metadata-audit) | Zero-dependency CLI & Node.js library auditing Word (.docx) OOXML metadata, comments & deleted tracked changes. | [`pdffields.com/word-to-pdf`](https://www.pdffields.com/word-to-pdf) |
+| [`excel-reconciliation-audit`](https://github.com/pdffields/excel-reconciliation-audit) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`html-tracker-audit`](https://github.com/pdffields/html-tracker-audit) | Zero-dependency CLI & Node.js library auditing local HTML invoices & saved emails for remote tracking pixels, <script> tags, iframes & XSS handlers. | [`pdffields.com/html-to-pdf`](https://www.pdffields.com/html-to-pdf) |
+| [`ofx-to-excel-audit`](https://github.com/pdffields/ofx-to-excel-audit) | Zero-dependency MIT Node.js CLI to parse OFX 1.02 SGML and OFX 2.x XML bank, credit card, and investment feeds locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-acroform-audit`](https://github.com/pdffields/pdf-acroform-audit) | Zero-dependency Node.js CLI to audit PDF AcroForm fields (/FT /Tx /Btn /Ch /Sig), detect dynamic Adobe XFA forms that fail in Chrome/Safari/Edge, check /NeedAppearances, and verify whether signed forms are properly flattened locally. Companion to https://www.pdffields.com/fillable-pdf and https://www.pdffields.com/flatten-pdf. | [`pdffields.com/fillable-pdf`](https://www.pdffields.com/fillable-pdf) |
+| [`pdf-annotations-audit`](https://github.com/pdffields/pdf-annotations-audit) | Zero-dependency Node.js CLI to audit PDF ISO 32000-1 markup annotations (/Highlight, /Text, /FreeText, /Ink) and reviewer metadata locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-bank-statement-qbo-audit`](https://github.com/pdffields/pdf-bank-statement-qbo-audit) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-bates-audit`](https://github.com/pdffields/pdf-bates-audit) | Zero-dependency Node.js CLI for legal discovery teams to verify sequential Bates numbering ranges, catch skipped numbers or duplicate Bates stamps, and detect unstripped PDF /Author /Producer metadata or multi-revision %%EOF history before opposing-counsel production. Companion to https://www.pdffields.com/bates-numbering-pdf. | [`pdffields.com/bates-numbering-pdf`](https://www.pdffields.com/bates-numbering-pdf) |
+| [`pdf-blank-pages-audit`](https://github.com/pdffields/pdf-blank-pages-audit) | Zero-dependency Node.js CLI to audit PDF page parity, duplex backing sheets, and booklet multiple-of-4 padding locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-color-audit`](https://github.com/pdffields/pdf-color-audit) | Zero-dependency CLI & Node.js library auditing PDF /ColorSpace declarations & drawing operators to detect copier color-click triggers. | [`pdffields.com/pdf-to-grayscale`](https://www.pdffields.com/pdf-to-grayscale) |
+| [`pdf-comments-audit`](https://github.com/pdffields/pdf-comments-audit) | Zero-dependency Node.js CLI to audit PDF review comments, sticky notes, highlights, redlines, and author metadata locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-image-audit`](https://github.com/pdffields/pdf-image-audit) | Zero-dependency CLI & Node.js library auditing PDF embedded /XObject /Image streams (/DCTDecode JPEG, /FlateDecode PNG, /SMask alpha & >40MP bomb risk). | [`pdffields.com/extract-images-from-pdf`](https://www.pdffields.com/extract-images-from-pdf) |
+| [`pdf-invoice-acroform-audit`](https://github.com/pdffields/pdf-invoice-acroform-audit) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-javascript-audit`](https://github.com/pdffields/pdf-javascript-audit) | Zero-dependency Node.js CLI to audit PDF files for embedded /JavaScript, /JS, /OpenAction, /AA, and /Launch active-content triggers locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-json-schema-audit`](https://github.com/pdffields/pdf-json-schema-audit) | Zero-dependency CLI to inspect PDF documents for structured JSON extraction readiness, page geometry, and text layers locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-margin-gutter-audit`](https://github.com/pdffields/pdf-margin-gutter-audit) | Zero-dependency Node.js CLI to audit PDF page margins, MediaBox/CropBox geometry, /Rotate, and print binding gutters locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-metadata-audit`](https://github.com/pdffields/pdf-metadata-audit) | Zero-dependency CLI to audit PDF /Info dictionaries, XMP streams, and %%EOF incremental revisions locally | [`pdffields.com/remove-pdf-metadata`](https://www.pdffields.com/remove-pdf-metadata) |
+| [`pdf-page-geometry-audit`](https://github.com/pdffields/pdf-page-geometry-audit) | Zero-dependency CLI & Node.js library auditing PDF /MediaBox, /CropBox, /TrimBox, /Rotate & duplex orientation. | [`pdffields.com/rotate-pdf`](https://www.pdffields.com/rotate-pdf) |
+| [`pdf-redaction-audit`](https://github.com/pdffields/pdf-redaction-audit) | Zero-dependency static forensic PDF redaction leak auditor for /Redact marks, %%EOF revisions, and /Info & XMP PII metadata | [`pdffields.com/pdf-redaction-checker`](https://www.pdffields.com/pdf-redaction-checker) |
+| [`pdf-security-audit`](https://github.com/pdffields/pdf-security-audit) | Zero-dependency CLI to inspect PDF /Encrypt dictionaries and ISO 32000-1 /P permission bitmasks locally | [`pdffields.com/protect-pdf`](https://www.pdffields.com/protect-pdf) |
+| [`pdf-table-excel-audit`](https://github.com/pdffields/pdf-table-excel-audit) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-table-grid-audit`](https://github.com/pdffields/pdf-table-grid-audit) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-web-form-readiness-audit`](https://github.com/pdffields/pdf-web-form-readiness-audit) | Zero-dependency Node.js CLI to audit PDF forms before publishing as shareable online fillable web forms locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`pdf-xref-audit`](https://github.com/pdffields/pdf-xref-audit) | Zero-dependency CLI & Node.js library auditing PDF cross-reference tables, startxref offsets, incremental %%EOF shadow revisions & corrupted trailers. | [`pdffields.com/repair-pdf`](https://www.pdffields.com/repair-pdf) |
+| [`qbo-ol222-encoding-fixer`](https://github.com/pdffields/qbo-ol222-encoding-fixer) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`qbo-ol222-validator`](https://github.com/pdffields/qbo-ol222-validator) | Zero-dependency QuickBooks .QBO, Quicken .QFX, and bank .OFX validator & Error OL-222 / OL-332 auto-repair CLI | [`pdffields.com/qbo-file-validator`](https://www.pdffields.com/qbo-file-validator) |
+| [`qbo-to-csv-audit`](https://github.com/pdffields/qbo-to-csv-audit) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`qif-to-qbo-audit`](https://github.com/pdffields/qif-to-qbo-audit) | Zero-dependency MIT Node.js CLI to parse Quicken .QIF bank and credit card ledgers and audit dates, signs, and balances locally. | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`w9-pdf-audit`](https://github.com/pdffields/w9-pdf-audit) |  | [`pdffields.com/`](https://www.pdffields.com/) |
+| [`xlsx-metadata-audit`](https://github.com/pdffields/xlsx-metadata-audit) | Zero-dependency CLI & Node.js library auditing Excel (.xlsx) metadata, hidden/veryHidden sheets & cell comments. | [`pdffields.com/excel-to-pdf`](https://www.pdffields.com/excel-to-pdf) |
 
-## Architecture Principles
+## Quick Usage
 
-- **Local Browser Execution**: Documents stay in browser RAM; no document bytes are uploaded during conversion, redaction, or inspection.
-- **Single-Revision Clean Rebuilds**: Exported PDFs are rebuilt with a single `%%EOF` trailer, scrubbed `/Info` dictionaries, and deleted XMP `/Metadata` streams.
-- **MIT Open-Source Audit Tooling**: Standalone zero-dependency CLI utilities verify document structure offline before files leave your machine.
+Every CLI is pure ESM Node.js with zero runtime dependencies and MIT license:
 
-## Contact
+```bash
+git clone https://github.com/pdffields/pdf-javascript-audit.git
+cd pdf-javascript-audit
+node cli.mjs sample.pdf --json
+```
 
-Support: [ezra@pdffields.com](mailto:ezra@pdffields.com)
+## Links
+
+- Web Suite: [https://www.pdffields.com/](https://www.pdffields.com/)
+- Support: `ezra@pdffields.com`
