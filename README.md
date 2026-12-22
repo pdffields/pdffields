@@ -11,7 +11,7 @@ Website: [https://www.pdffields.com](https://www.pdffields.com)
 | PDF Forms & Tax Filings | [Fillable PDF Creator](https://www.pdffields.com/fillable-pdf), [Fillable Invoice PDF](https://www.pdffields.com/fillable-invoice-pdf), [Word to Fillable PDF](https://www.pdffields.com/word-to-fillable-pdf), [PDF to Web Form](https://www.pdffields.com/pdf-to-web-form), [Fill & Sign PDF](https://www.pdffields.com/fill-and-sign), [Fill W-9 PDF](https://www.pdffields.com/fill-w9-pdf) |
 | Redaction, Compliance & Legal | [PDF Redaction Checker](https://www.pdffields.com/pdf-redaction-checker), [True Raster Redact PDF](https://www.pdffields.com/redact-pdf), [Redact Bank Statement PDF](https://www.pdffields.com/redact-bank-statement-pdf), [Bates Numbering PDF](https://www.pdffields.com/bates-numbering-pdf), [Flatten PDF](https://www.pdffields.com/flatten-pdf), [Remove Comments from PDF](https://www.pdffields.com/remove-comments-from-pdf), [Remove Links from PDF](https://www.pdffields.com/remove-links-from-pdf), [PDF Metadata Editor](https://www.pdffields.com/pdf-metadata-editor) |
 | Accounting & Bank Statements | [PDF to QBO](https://www.pdffields.com/pdf-to-qbo), [CSV to QBO](https://www.pdffields.com/csv-to-qbo), [QIF to QBO](https://www.pdffields.com/qif-to-qbo), [QBO to CSV](https://www.pdffields.com/qbo-to-csv), [OFX to Excel](https://www.pdffields.com/ofx-to-excel), [QBO File Validator](https://www.pdffields.com/qbo-file-validator), [Bank Statement to Excel](https://www.pdffields.com/bank-statement-to-excel), [Extract Tables from PDF](https://www.pdffields.com/extract-tables-from-pdf), [PDF to Excel](https://www.pdffields.com/pdf-to-excel), [PDF to CSV](https://www.pdffields.com/pdf-to-csv) |
-| Developer, Print & Core PDF Utilities | [Add Margins to PDF](https://www.pdffields.com/add-margins-to-pdf), [PDF DPI Checker](https://www.pdffields.com/pdf-dpi-checker), [PDF to JSON & NDJSON](https://www.pdffields.com/pdf-to-json), [Deskew PDF](https://www.pdffields.com/deskew-pdf), [Compare PDF](https://www.pdffields.com/compare-pdf), [Compress PDF](https://www.pdffields.com/compress-pdf), [Merge PDF](https://www.pdffields.com/merge-pdf), [Split PDF](https://www.pdffields.com/split-pdf), [Unlock PDF](https://www.pdffields.com/unlock-pdf), [Protect PDF](https://www.pdffields.com/protect-pdf) |
+| Developer, Print & Core PDF Utilities | [Split PDF Pages in Half](https://www.pdffields.com/split-pdf-pages-in-half), [PDF to GIF](https://www.pdffields.com/pdf-to-gif), [Add Blank Page to PDF](https://www.pdffields.com/add-blank-page-to-pdf), [Add Margins to PDF](https://www.pdffields.com/add-margins-to-pdf), [PDF DPI Checker](https://www.pdffields.com/pdf-dpi-checker), [PDF to JSON & NDJSON](https://www.pdffields.com/pdf-to-json), [Deskew PDF](https://www.pdffields.com/deskew-pdf), [Compare PDF](https://www.pdffields.com/compare-pdf), [Compress PDF](https://www.pdffields.com/compress-pdf), [Merge PDF](https://www.pdffields.com/merge-pdf), [Split PDF](https://www.pdffields.com/split-pdf), [Unlock PDF](https://www.pdffields.com/unlock-pdf), [Protect PDF](https://www.pdffields.com/protect-pdf) |
 
 ## Open-Source MIT Audit CLIs (Zero Dependencies)
 
@@ -34,8 +34,6 @@ Zero-dependency Node.js (`>=18`) inspection and audit CLIs for CI pipelines, leg
 | [`xlsx-metadata-audit`](https://github.com/pdffields/xlsx-metadata-audit) | Audit Excel `.xlsx` workbook metadata, external links, and hidden sheets | [Excel to PDF](https://www.pdffields.com/excel-to-pdf) |
 | [`html-tracker-audit`](https://github.com/pdffields/html-tracker-audit) | Scan HTML documents for third-party scripts, tracking pixels, and beacons | [HTML to PDF](https://www.pdffields.com/html-to-pdf) |
 
-| [`pdf-blank-pages-audit`](https://github.com/pdffields/pdf-blank-pages-audit) | Audit PDF duplex even/odd & booklet multiple-of-4 page parity, mixed dimensions, and blank-page readiness locally | [Add Blank Page to PDF](https://www.pdffields.com/add-blank-page-to-pdf) |
-
 ## Architecture Principles
 
 - **Local Browser Execution**: Documents stay in browser RAM; no document bytes are uploaded during conversion, redaction, or inspection.
@@ -45,4 +43,3 @@ Zero-dependency Node.js (`>=18`) inspection and audit CLIs for CI pipelines, leg
 ## Contact
 
 Support: [ezra@pdffields.com](mailto:ezra@pdffields.com)
-- [`pdf-gif-audit`](https://github.com/pdffields/pdf-gif-audit) - Audit GIF89a headers, `NETSCAPE2.0` loops, frame delays, palettes, and trailers (`pdffields.com/pdf-to-gif`)
