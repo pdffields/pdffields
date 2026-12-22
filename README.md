@@ -45,3 +45,4 @@ Zero-dependency Node.js (`>=18`) inspection and audit CLIs for CI pipelines, leg
 ## Contact
 
 Support: [ezra@pdffields.com](mailto:ezra@pdffields.com)
+- [`pdf-gif-audit`](https://github.com/pdffields/pdf-gif-audit) - Audit GIF89a headers, `NETSCAPE2.0` loops, frame delays, palettes, and trailers (`pdffields.com/pdf-to-gif`)
