@@ -19,6 +19,15 @@ Zero-dependency Node.js (`>=18`) inspection and audit CLIs for CI pipelines, leg
 
 | Repository | Purpose | Web Companion |
 | --- | --- | --- |
+| [`pdf-bank-statement-qbo-audit`](https://github.com/pdffields/pdf-bank-statement-qbo-audit) | Audit PDF bank statements for extractable text, running balances, and QBO import readiness | [PDF to QBO](https://www.pdffields.com/pdf-to-qbo) |
+| [`qbo-ol222-encoding-fixer`](https://github.com/pdffields/qbo-ol222-encoding-fixer) | Detect and repair QuickBooks OL-222 invalid SGML entities, non-ASCII bytes, and broken tags | [Fix QuickBooks OL-222 Error](https://www.pdffields.com/fix-quickbooks-ol-222-error) |
+| [`csv-qbo-preflight`](https://github.com/pdffields/csv-qbo-preflight) | Preflight bank CSV exports for dates, amounts, duplicates, and QuickBooks Web Connect compatibility | [CSV to QBO](https://www.pdffields.com/csv-to-qbo) |
+| [`pdf-invoice-acroform-audit`](https://github.com/pdffields/pdf-invoice-acroform-audit) | Audit fillable invoice PDFs for AcroForm field completeness, calculation actions, and metadata leaks | [Fillable Invoice PDF](https://www.pdffields.com/fillable-invoice-pdf) |
+| [`w9-pdf-audit`](https://github.com/pdffields/w9-pdf-audit) | Preflight IRS Form W-9 PDFs for TIN formatting, tax classification checkboxes, and signature readiness | [Fill W-9 PDF](https://www.pdffields.com/fill-w9-pdf) |
+| [`pdf-table-excel-audit`](https://github.com/pdffields/pdf-table-excel-audit) | Audit tabular PDF statements for column alignment, numeric parsing, and Excel export fidelity | [PDF to Excel](https://www.pdffields.com/pdf-to-excel) |
+| [`pdf-table-grid-audit`](https://github.com/pdffields/pdf-table-grid-audit) | Inspect ruled and borderless PDF table grids, row consistency, and formula-injection safety | [Extract Tables from PDF](https://www.pdffields.com/extract-tables-from-pdf) |
+| [`excel-reconciliation-audit`](https://github.com/pdffields/excel-reconciliation-audit) | Verify opening balances, debits, credits, and closing balance reconciliation across Excel ledgers | [Bank Reconciliation Excel](https://www.pdffields.com/bank-reconciliation-excel) |
+| [`qbo-to-csv-audit`](https://github.com/pdffields/qbo-to-csv-audit) | Parse QuickBooks `.QBO`/`.OFX` ledgers and audit transaction counts, dates, and CSV export integrity | [QBO to CSV](https://www.pdffields.com/qbo-to-csv) |
 | [`pdf-redaction-audit`](https://github.com/pdffields/pdf-redaction-audit) | Detect hidden text underneath black redaction boxes and unflattened annotations | [PDF Redaction Checker](https://www.pdffields.com/pdf-redaction-checker) |
 | [`qbo-ol222-validator`](https://github.com/pdffields/qbo-ol222-validator) | Validate QuickBooks Web Connect `.QBO` files against OL-222 and OFX/SGML rules | [QBO File Validator](https://www.pdffields.com/qbo-file-validator) |
 | [`pdf-acroform-audit`](https://github.com/pdffields/pdf-acroform-audit) | Inspect AcroForm fields, XFA packets, widgets, and read-only states | [Fillable PDF Creator](https://www.pdffields.com/fillable-pdf) |
