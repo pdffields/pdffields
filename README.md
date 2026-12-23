@@ -1,19 +1,25 @@
 # PDFFields Open-Source MIT CLIs
 
-Zero-dependency Node.js command-line inspection, validation, and preflight utilities companion to **[PDFFields](https://www.pdffields.com)** (124 browser-local PDF and QuickBooks/OFX/IIF utilities running 100% in browser RAM with zero file uploads).
+Zero-dependency Node.js command-line inspection, validation, and preflight utilities companion to **[PDFFields](https://www.pdffields.com)** (126+ browser-local PDF and QuickBooks/OFX/IIF utilities running 100% in browser RAM with zero file uploads).
 
-## Published MIT Repositories (63 Live on GitHub, GitLab, Bitbucket, Codeberg & LibHunt)
+## Published MIT Repositories (73 Live on GitHub, GitLab, Bitbucket, Codeberg & LibHunt)
 
 | Repository | Companion Browser Tool | What It Audits |
 | --- | --- | --- |
+| [`amex-qbo-audit`](https://github.com/pdffields/amex-qbo-audit) | [/amex-statement-to-qbo](https://www.pdffields.com/amex-statement-to-qbo) | Zero-dependency Node.js CLI to validate American Express QuickBooks .qbo files for INTU.BID 3101, CREDITCARDMSGSRSV1/CCSTMTRS structure, inverted credit card charge signs, OL-222 issues, and duplicate FITIDs. |
 | [`avif-pdf-audit`](https://github.com/pdffields/avif-pdf-audit) | [/](https://www.pdffields.com) | Zero-dependency CLI to inspect AVIF ISO BMFF containers (ftyp brand, ispe dimensions, pixel bomb bounds, EXIF/ICC metadata) before PDF compilation. |
 | [`bank-statement-excel-audit`](https://github.com/pdffields/bank-statement-excel-audit) | [/](https://www.pdffields.com) |  |
 | [`base64-pdf-inspect`](https://github.com/pdffields/base64-pdf-inspect) | [/](https://www.pdffields.com) | Zero-dependency Node.js CLI to decode Base64, Base64url, and data-URI PDF strings and verify %PDF header, %%EOF trailer, page count, and SHA-256 hash offline. |
 | [`bmp-pdf-inspect`](https://github.com/pdffields/bmp-pdf-inspect) | [/](https://www.pdffields.com) | Zero-dependency Node.js CLI to inspect Windows BMP bitmap headers (dimensions, bit depth, DPI, compression, and pixel byte size) before compiling lossless PDF pages. |
+| [`bofa-qbo-audit`](https://github.com/pdffields/bofa-qbo-audit) | [/bank-of-america-statement-to-qbo](https://www.pdffields.com/bank-of-america-statement-to-qbo) | Zero-dependency Node.js CLI to audit Bank of America QuickBooks .qbo files for INTU.BID 5959, OL-222 illegal characters, duplicate FITIDs, date normalization, and exact BigInt cent totals. |
+| [`capital-one-qbo-audit`](https://github.com/pdffields/capital-one-qbo-audit) | [/capital-one-statement-to-qbo](https://www.pdffields.com/capital-one-statement-to-qbo) | Zero-dependency Node.js CLI to validate Capital One QuickBooks .qbo Web Connect files for INTU.BID 1009, OL-222 compliance, duplicate FITIDs, unescaped XML entities, and exact BigInt cent totals. |
 | [`cbz-comic-pdf-audit`](https://github.com/pdffields/cbz-comic-pdf-audit) | [/](https://www.pdffields.com) | Zero-dependency Node.js CLI to audit CBZ comic book archives for page order, image formats, aspect ratios, hidden macOS junk files, and ComicInfo.xml metadata bef... |
+| [`chase-qbo-audit`](https://github.com/pdffields/chase-qbo-audit) | [/chase-statement-to-qbo](https://www.pdffields.com/chase-statement-to-qbo) | Zero-dependency Node.js CLI to validate Chase QuickBooks .qbo Web Connect files for INTU.BID 10898, OL-222/OL-332 compliance, duplicate FITIDs, unescaped XML entities, and BigInt cent balance accuracy. |
+| [`citibank-qbo-audit`](https://github.com/pdffields/citibank-qbo-audit) | [/citibank-statement-to-qbo](https://www.pdffields.com/citibank-statement-to-qbo) | Zero-dependency Node.js CLI to validate Citibank QuickBooks .qbo Web Connect files for INTU.BID 24909, OL-222 compliance, duplicate FITIDs, unescaped XML entities, and exact BigInt cent totals. |
 | [`csv-formula-audit`](https://github.com/pdffields/csv-formula-audit) | [/pdf-to-csv](https://www.pdffields.com/pdf-to-csv) | Zero-dependency CLI & Node.js library auditing CSV/TSV OWASP CWE-1236 formula injection & accounting hygiene. |
 | [`csv-iif-audit`](https://github.com/pdffields/csv-iif-audit) | [/](https://www.pdffields.com) |  |
 | [`csv-ofx-audit`](https://github.com/pdffields/csv-ofx-audit) | [/](https://www.pdffields.com) |  |
+| [`csv-pdf-layout-audit`](https://github.com/pdffields/csv-pdf-layout-audit) | [/csv-to-pdf](https://www.pdffields.com/csv-to-pdf) | Zero-dependency Node.js CLI to audit RFC 4180 CSV and TSV files for ragged columns, unclosed quotes, formula risks, and portrait vs landscape PDF table page fit. |
 | [`csv-qbo-preflight`](https://github.com/pdffields/csv-qbo-preflight) | [/](https://www.pdffields.com) |  |
 | [`docx-form-fields-audit`](https://github.com/pdffields/docx-form-fields-audit) | [/](https://www.pdffields.com) | Zero-dependency Node.js CLI to audit Word (.docx) files for legacy form fields, content controls, and fillable PDF readiness locally. |
 | [`docx-metadata-audit`](https://github.com/pdffields/docx-metadata-audit) | [/word-to-pdf](https://www.pdffields.com/word-to-pdf) | Zero-dependency CLI & Node.js library auditing Word (.docx) OOXML metadata, comments & deleted tracked changes. |
@@ -54,6 +60,7 @@ Zero-dependency Node.js command-line inspection, validation, and preflight utili
 | [`pdf-pagination-audit`](https://github.com/pdffields/pdf-pagination-audit) | [/](https://www.pdffields.com) |  |
 | [`pdf-paper-size-audit`](https://github.com/pdffields/pdf-paper-size-audit) | [/](https://www.pdffields.com) |  |
 | [`pdf-redaction-audit`](https://github.com/pdffields/pdf-redaction-audit) | [/pdf-redaction-checker](https://www.pdffields.com/pdf-redaction-checker) | Zero-dependency static forensic PDF redaction leak auditor for /Redact marks, %%EOF revisions, and /Info & XMP PII metadata |
+| [`pdf-redaction-verify`](https://github.com/pdffields/pdf-redaction-verify) | [/redact-pdf](https://www.pdffields.com/redact-pdf) | Zero-dependency Node.js CLI to inspect PDFs for risky redaction artifacts: unapplied /Redact annotations, multiple %%EOF incremental revisions, surviving /Info and XMP metadata, and raw sensitive patterns. |
 | [`pdf-security-audit`](https://github.com/pdffields/pdf-security-audit) | [/protect-pdf](https://www.pdffields.com/protect-pdf) | Zero-dependency CLI to inspect PDF /Encrypt dictionaries and ISO 32000-1 /P permission bitmasks locally |
 | [`pdf-table-excel-audit`](https://github.com/pdffields/pdf-table-excel-audit) | [/](https://www.pdffields.com) |  |
 | [`pdf-table-grid-audit`](https://github.com/pdffields/pdf-table-grid-audit) | [/](https://www.pdffields.com) |  |
@@ -62,12 +69,15 @@ Zero-dependency Node.js command-line inspection, validation, and preflight utili
 | [`pdf-web-form-readiness-audit`](https://github.com/pdffields/pdf-web-form-readiness-audit) | [/](https://www.pdffields.com) | Zero-dependency Node.js CLI to audit PDF forms before publishing as shareable online fillable web forms locally. |
 | [`pdf-webp-audit`](https://github.com/pdffields/pdf-webp-audit) | [/](https://www.pdffields.com) | Zero-dependency Node.js CLI to audit RIFF WebP exports (VP8, VP8L, VP8X dimensions, alpha flags, ICCP/EXIF/XMP metadata chunks) and PDF page raster budgets locally. |
 | [`pdf-xref-audit`](https://github.com/pdffields/pdf-xref-audit) | [/repair-pdf](https://www.pdffields.com/repair-pdf) | Zero-dependency CLI & Node.js library auditing PDF cross-reference tables, startxref offsets, incremental %%EOF shadow revisions & corrupted trailers. |
+| [`pnc-qbo-audit`](https://github.com/pdffields/pnc-qbo-audit) | [/pnc-statement-to-qbo](https://www.pdffields.com/pnc-statement-to-qbo) | Zero-dependency Node.js CLI to validate PNC Bank QuickBooks .qbo Web Connect files for INTU.BID 6209, OL-222 compliance, duplicate FITIDs, unescaped XML entities, and exact BigInt cent totals. |
+| [`qbo-excel-audit`](https://github.com/pdffields/qbo-excel-audit) | [/qbo-to-excel](https://www.pdffields.com/qbo-to-excel) | Zero-dependency Node.js CLI to audit QuickBooks .qbo and .ofx bank statements for INTU.BID validity, duplicate FITIDs, BigInt cent totals, and Excel formula injection before spreadsheet conversion. |
 | [`qbo-ol222-encoding-fixer`](https://github.com/pdffields/qbo-ol222-encoding-fixer) | [/](https://www.pdffields.com) |  |
 | [`qbo-ol222-validator`](https://github.com/pdffields/qbo-ol222-validator) | [/qbo-file-validator](https://www.pdffields.com/qbo-file-validator) | Zero-dependency QuickBooks .QBO, Quicken .QFX, and bank .OFX validator & Error OL-222 / OL-332 auto-repair CLI |
 | [`qbo-to-csv-audit`](https://github.com/pdffields/qbo-to-csv-audit) | [/](https://www.pdffields.com) |  |
 | [`qif-to-qbo-audit`](https://github.com/pdffields/qif-to-qbo-audit) | [/](https://www.pdffields.com) | Zero-dependency MIT Node.js CLI to parse Quicken .QIF bank and credit card ledgers and audit dates, signs, and balances locally. |
 | [`redact-bank-statement-audit`](https://github.com/pdffields/redact-bank-statement-audit) | [/](https://www.pdffields.com) |  |
 | [`w9-pdf-audit`](https://github.com/pdffields/w9-pdf-audit) | [/](https://www.pdffields.com) |  |
+| [`wells-fargo-qbo-audit`](https://github.com/pdffields/wells-fargo-qbo-audit) | [/wells-fargo-statement-to-qbo](https://www.pdffields.com/wells-fargo-statement-to-qbo) | Zero-dependency Node.js CLI to validate Wells Fargo QuickBooks .qbo Web Connect files for INTU.BID 3000, OL-222 compliance, duplicate FITIDs, unescaped XML entities, and exact BigInt cent totals. |
 | [`xlsx-metadata-audit`](https://github.com/pdffields/xlsx-metadata-audit) | [/excel-to-pdf](https://www.pdffields.com/excel-to-pdf) | Zero-dependency CLI & Node.js library auditing Excel (.xlsx) metadata, hidden/veryHidden sheets & cell comments. |
 
 ## Usage
