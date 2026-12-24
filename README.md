@@ -131,3 +131,5 @@ All converters run 100% inside browser RAM with zero server uploads, fail-closed
 - **Codeberg Mirror**: [https://codeberg.org/pdffields](https://codeberg.org/pdffields)
 
 All repositories are released under the **MIT License** and run 100% offline in Node.js with zero external npm dependencies.
+
+- **[SSH Key Generator (Ed25519, ECDSA, RSA-4096) & `authorized_keys` Fleet Auditor](https://www.pdffields.com/ssh-key-generator)** — Pure-TypeScript RFC 8032 Ed25519 & WebCrypto ECDSA/RSA keygen (`openssh-key-v1`), Drunken Bishop randomart, DNS `SSHFP`, hardened `~/.ssh/config` builder, and 500-key fail-closed private-key firewall.
