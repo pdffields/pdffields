@@ -1,6 +1,7 @@
 # PDFFields Open-Source MIT CLIs
 
 Zero-dependency Node.js command-line inspection, validation, and preflight utilities companion to **[PDFFields](https://www.pdffields.com)** (171 browser-local PDF, QuickBooks/OFX/IIF, and developer data utilities including [JSON Diff & RFC 6902 Patch](https://www.pdffields.com/json-diff), [Base64 Decode & Encode](https://www.pdffields.com/base64-decode), [Diff Checker](https://www.pdffields.com/diff-checker), [JSON Formatter](https://www.pdffields.com/json-formatter), and [CSV Viewer](https://www.pdffields.com/csv-viewer), running 100% in browser RAM with zero file uploads).
+- **[Barcode Generator & Avery/Thermal Label Sheet Studio](https://www.pdffields.com/barcode-generator)**: 7 ISO/GS1 1D barcode standards (UPC-A, EAN-13, EAN-8, Code 128, Code 39, ITF-14, Codabar), vector SVG & 300 DPI PNG free, plus Avery 5160/5163/5164 & Thermal 4x6 vector PDF label sheets
 
 ## Published MIT Repositories (88 Live on GitHub, GitLab, Bitbucket, Codeberg & LibHunt)
 
