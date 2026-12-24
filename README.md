@@ -1,6 +1,6 @@
 # PDFFields Open-Source MIT CLIs
 
-Zero-dependency Node.js command-line inspection, validation, and preflight utilities companion to **[PDFFields](https://www.pdffields.com)** (169 browser-local PDF, QuickBooks/OFX/IIF, and developer data utilities including [Base64 Decode & Encode](https://www.pdffields.com/base64-decode), [Diff Checker](https://www.pdffields.com/diff-checker), [JSON Formatter](https://www.pdffields.com/json-formatter), and [CSV Viewer](https://www.pdffields.com/csv-viewer), running 100% in browser RAM with zero file uploads).
+Zero-dependency Node.js command-line inspection, validation, and preflight utilities companion to **[PDFFields](https://www.pdffields.com)** (170 browser-local PDF, QuickBooks/OFX/IIF, and developer data utilities including [JSON Diff & RFC 6902 Patch](https://www.pdffields.com/json-diff), [Base64 Decode & Encode](https://www.pdffields.com/base64-decode), [Diff Checker](https://www.pdffields.com/diff-checker), [JSON Formatter](https://www.pdffields.com/json-formatter), and [CSV Viewer](https://www.pdffields.com/csv-viewer), running 100% in browser RAM with zero file uploads).
 
 ## Published MIT Repositories (88 Live on GitHub, GitLab, Bitbucket, Codeberg & LibHunt)
 
