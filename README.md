@@ -1,6 +1,6 @@
 # PDFFields Open-Source MIT CLIs
 
-Zero-dependency Node.js command-line inspection, validation, and preflight utilities companion to **[PDFFields](https://www.pdffields.com)** (150 browser-local PDF and QuickBooks/OFX/IIF utilities running 100% in browser RAM with zero file uploads).
+Zero-dependency Node.js command-line inspection, validation, and preflight utilities companion to **[PDFFields](https://www.pdffields.com)** (167 browser-local PDF, QuickBooks/OFX/IIF, and developer data utilities running 100% in browser RAM with zero file uploads).
 
 ## Published MIT Repositories (88 Live on GitHub, GitLab, Bitbucket, Codeberg & LibHunt)
 
@@ -95,9 +95,25 @@ Zero-dependency Node.js command-line inspection, validation, and preflight utili
 | [`wells-fargo-qbo-audit`](https://github.com/pdffields/wells-fargo-qbo-audit) | [/wells-fargo-statement-to-qbo](https://www.pdffields.com/wells-fargo-statement-to-qbo) | Zero-dependency Node.js CLI to validate Wells Fargo QuickBooks .qbo Web Connect files for INTU.BID 3000, OL-222 compliance, duplicate FITIDs, unescaped XML entities, and exact BigInt cent... |
 | [`xlsx-metadata-audit`](https://github.com/pdffields/xlsx-metadata-audit) | [/excel-to-pdf](https://www.pdffields.com/excel-to-pdf) | Zero-dependency CLI & Node.js library auditing Excel (.xlsx) metadata, hidden/veryHidden sheets & cell comments. |
 
+## Featured Browser-Local Developer & Data Converters (Zero Server Uploads)
+
+All converters run 100% inside browser RAM with zero server uploads, fail-closed DevOps secret/PII firewalls, and SHA-256 Proof PDF certificates:
+
+- [JSON Formatter, Validator & PII Redactor](https://www.pdffields.com/json-formatter) (JSON, JSONC, NDJSON, Draft 2020-12 Schema, TypeScript)
+- [XML Formatter, Validator & XXE Firewall](https://www.pdffields.com/xml-formatter) (XSD inference, XPath-Lite, XXE protection)
+- [CSV & TSV Viewer, Profiler & PII Redactor](https://www.pdffields.com/csv-viewer) (25 MB virtualized grid, OWASP CWE-1236 guard)
+- [CSV & TSV to JSON Compiler](https://www.pdffields.com/csv-to-json) (nested objects, NDJSON, JSON Schema)
+- [Excel (.XLSX / .ODS) to Clean CSV & TSV](https://www.pdffields.com/excel-to-csv) (multi-sheet export, formula injection shield)
+- [YAML 1.2 to JSON, NDJSON & TypeScript](https://www.pdffields.com/yaml-to-json) (Norway/octal linter, Billion-Laughs firewall)
+- [JSON, JSONC & NDJSON to YAML 1.2](https://www.pdffields.com/json-to-yaml) (auto-quoting guards, K8s/Helm linter, Helm values.yaml)
+- [Markdown to HTML Compiler & XSS Firewall](https://www.pdffields.com/markdown-to-html) | [HTML to Markdown](https://www.pdffields.com/html-to-markdown)
+- [JSON to Excel (.XLSX)](https://www.pdffields.com/json-to-excel) | [JSON to CSV](https://www.pdffields.com/json-to-csv) | [XML to JSON](https://www.pdffields.com/xml-to-json) | [XML to CSV](https://www.pdffields.com/xml-to-csv) | [TXT to CSV](https://www.pdffields.com/txt-to-csv)
+- [vCard (.VCF) to CSV](https://www.pdffields.com/vcard-to-csv) | [CSV to vCard (.VCF)](https://www.pdffields.com/csv-to-vcard)
+- [PDF to PDF/A (Archival)](https://www.pdffields.com/pdf-to-pdfa) | [Linearize PDF](https://www.pdffields.com/linearize-pdf) | [PDF Font Finder](https://www.pdffields.com/pdf-font-finder) | [Darken PDF Text](https://www.pdffields.com/darken-pdf)
+
 ## Also Available On
 
-- **Web Suite (150 Local Browser Tools)**: [https://www.pdffields.com](https://www.pdffields.com)
+- **Web Suite (167 Local Browser Tools)**: [https://www.pdffields.com](https://www.pdffields.com)
 - **GitLab Mirror**: [https://gitlab.com/pdffields](https://gitlab.com/pdffields)
 - **Bitbucket Mirror**: [https://bitbucket.org/pdffields](https://bitbucket.org/pdffields)
 - **Codeberg Mirror**: [https://codeberg.org/pdffields](https://codeberg.org/pdffields)
